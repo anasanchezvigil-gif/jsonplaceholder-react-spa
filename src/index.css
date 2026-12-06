@@ -1,0 +1,177 @@
+:root {
+  --brand-primary: #4f46e5;
+  --brand-secondary: #7c3aed;
+  --brand-soft: #eef2ff;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --surface-bg: #f8fafc;
+  --card-border: rgba(226, 232, 240, 0.85);
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--surface-bg);
+  background-image:
+    radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.08) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(168, 85, 247, 0.07) 0px, transparent 50%);
+  color: var(--text-main);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Navbar translúcida estilo cristal */
+.navbar-custom {
+  background: rgba(255, 255, 255, 0.86) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--card-border);
+}
+
+.navbar-custom .navbar-brand {
+  color: var(--text-main) !important;
+  letter-spacing: -0.02em;
+}
+
+.navbar-custom .nav-link {
+  color: var(--text-muted) !important;
+  font-weight: 500;
+  border-radius: 999px;
+  transition: all 0.2s ease;
+}
+
+.navbar-custom .nav-link:hover {
+  color: var(--brand-primary) !important;
+  background-color: var(--brand-soft);
+}
+
+.navbar-custom .nav-link.active {
+  color: #ffffff !important;
+  background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary)) !important;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+}
+
+/* Banner principal con degradado pastel-índigo */
+.hero-banner {
+  background: linear-gradient(135deg, #312e81 0%, #4f46e5 55%, #7c3aed 100%);
+  color: #ffffff;
+  border-radius: 1.5rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 40px -15px rgba(79, 70, 229, 0.35);
+}
+
+.hero-banner::after {
+  content: '';
+  position: absolute;
+  top: -40%;
+  right: -10%;
+  width: 360px;
+  height: 360px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.16) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* Tarjetas delicadas */
+.card {
+  border: 1px solid var(--card-border) !important;
+  border-radius: 1.15rem !important;
+  background-color: #ffffff;
+  box-shadow: 0 4px 20px -4px rgba(15, 23, 42, 0.04) !important;
+}
+
+.card-header {
+  border-top-left-radius: 1.15rem !important;
+  border-top-right-radius: 1.15rem !important;
+}
+
+.card-hover {
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.25s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  border-color: rgba(99, 102, 241, 0.35) !important;
+  box-shadow: 0 16px 32px -10px rgba(79, 70, 229, 0.14) !important;
+}
+
+/* Botones estilizados */
+.btn-primary {
+  background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+  border: none;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.22);
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: linear-gradient(135deg, #4338ca, #6d28d9);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(79, 70, 229, 0.32);
+}
+
+.btn-outline-primary {
+  color: var(--brand-primary);
+  border-color: rgba(79, 70, 229, 0.3);
+  border-radius: 0.75rem;
+  font-weight: 600;
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--brand-primary);
+  border-color: var(--brand-primary);
+}
+
+.btn-outline-danger,
+.btn-outline-secondary,
+.btn-light,
+.btn-outline-light {
+  border-radius: 0.75rem;
+}
+
+/* Inputs y selects suaves */
+.form-control,
+.form-select {
+  border-radius: 0.75rem;
+  border: 1px solid #cbd5e1;
+  padding: 0.625rem 0.9rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.12);
+}
+
+/* Badges y detalles */
+.badge {
+  border-radius: 999px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.text-primary {
+  color: var(--brand-primary) !important;
+}
+
+.bg-primary {
+  background-color: var(--brand-primary) !important;
+}
+
+.bg-primary-subtle {
+  background-color: var(--brand-soft) !important;
+}
+
+/* Ajuste para el botón hamburguesa en navbar clara */
+.navbar-toggler {
+  border-color: rgba(79, 70, 229, 0.25);
+}
+
+.navbar-toggler-icon {
+  filter: invert(25%) sepia(85%) saturate(2500%) hue-rotate(235deg);
+}
